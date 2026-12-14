@@ -2,7 +2,7 @@
 <h3 align="center">💻 Developer | 🌐 Tech Enthusiast | 🇮🇳 India</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Welcome+to+my+GitHub!;Laravel+and+React+Developer;Always+Learning+Something+New!&center=true&width=380&height=45">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Welcome+to+my+GitHub!;Laravel,+Django+and+React+Developer;Always+Learning+Something+New!&center=true&width=420&height=45">
 </p>
 
 <img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/media/7ed7d5ca074b48b328150e5a231f8e00.gif">
@@ -12,10 +12,10 @@
 ### 🚀 About Me
 
 - 🔭 I’m currently working at a **private company**
-- 🌱 Currently learning: **React.js, DevOps**
-- 🤝 I’m looking for help with **Laravel and React.js**
+- 🌱 Currently learning: **React.js, AWS**
+- 🤝 I’m looking for help with **Laravel ,React.js python and django**
 - 👯 I’m open to collaborate on **Open Source Projects**
-- 💬 Ask me about **Laravel, PHP, MySQL, REST APIs**
+- 💬 Ask me about **Laravel, PHP, Python, Django, MySQL, REST APIs**
 - ⚡ Fun fact: **I love learning new technologies & hitting the gym**
 
 ---
@@ -24,12 +24,12 @@
 
 #### 👩‍💻 Languages & Frameworks:
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,react,nodejs,html,css,bootstrap,tailwind" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,py,django,js,react,nodejs,html,css,bootstrap,tailwind" />
 </p>
 
 #### 🛢️ Databases & Cloud:
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,firebase" />
+  <img src="https://skillicons.dev/icons?i=mysql,firebase,aws" />
 </p>
 
 #### ⚙️ Tools & Platforms:
